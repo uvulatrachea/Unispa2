@@ -103,3 +103,7 @@ Click Save. You will now be able to browse all of your tables!
 *   **Rebuild containers:** `docker compose up -d --build`
 *   **Check logs:** `docker compose logs -f`
 *   **Access the PHP container shell:** `docker compose exec php bash`
+
+
+REMINDERRR
+JANGAN UBAH .env DENGAN docker-compose.yml
