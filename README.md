@@ -82,6 +82,20 @@ PgAdmin Email Address and Password:
 Email: admin@admin.com
 Password: password
 
+How to Connect pgAdmin to Your Database
+Once inside pgAdmin, you need to connect it to the running PostgreSQL container:
+
+Right-click Servers -> Register -> Server...
+On the General tab:
+Name: UniSpa DB (or anything you want)
+On the Connection tab:
+Host name/address: pgsql (this matches the container name)
+Port: 5432
+Maintenance database: unispa
+Username: sail
+Password: password
+Click Save. You will now be able to browse all of your tables!
+
 ---
 
 ## 🛠 Useful Docker Commands
