@@ -76,7 +76,11 @@ Once all containers and services are up, open your browser and navigate to:
 *   **Customer/Guest Website:** [http://localhost:8080](http://localhost:8080)
 *   **Admin Panel:** [http://localhost:8080/admin/login](http://localhost:8080/admin/login)
 *   **Staff Portal:** [http://localhost:8080/staff/login](http://localhost:8080/staff/login)
-*   **PgAdmin Database Panel:** [http://localhost:5050](http://localhost:5050)
+*   **PgAdmin Database Panel:** [http://localhost:5050](http://localhost:50432)
+
+PgAdmin Email Address and Password:
+Email: admin@admin.com
+Password: password
 
 ---
 
